@@ -1,0 +1,17 @@
+.subpage { min-height: 100vh; overflow: clip; background: #0c0806; animation: subpage-in .55s ease-out both; }
+.subpage-screen-reader { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+.subpage-header .nav-links a.current-page { color: #e4bd64; }
+.subpage-intro { padding: 172px 24px 16px; }
+.subpage-intro .section-heading { margin-bottom: 56px; }
+.subpage-intro .section-heading h2 { font-size: clamp(38px, 5vw, 54px); }
+.subpage-intro .section-description { max-width: 590px; }
+.subpage .content-width { width: min(1120px, calc(100% - 48px)); }
+.subpage .section-divider { margin-top: 104px; }
+.subpage a:focus-visible, .subpage button:focus-visible { outline: 1px solid #e3b850; outline-offset: 4px; }
+@keyframes subpage-in { from { opacity: .55; } to { opacity: 1; } }
+@media (max-width: 760px) {
+  .subpage-intro { padding: 135px 18px 10px; }
+  .subpage-intro .section-heading { margin-bottom: 42px; }
+  .subpage .content-width { width: calc(100% - 36px); }
+  .subpage .section-divider { margin-top: 72px; }
+}
