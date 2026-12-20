@@ -36,7 +36,7 @@ export default function Services() {
         <section className="service-page-grid content-width" aria-label="Photography services">
           {services.map((service, index) => (
             <Reveal key={service.title} delay={index * 70}>
-              <article className="photo-card service-page-card" data-lightbox-src={service.image} data-lightbox-alt={service.title} role="button" tabIndex={0} aria-label={`Enlarge ${service.title} photograph`} style={{ '--card-image': `url("${service.image}")` }}>
+              <article className="photo-card service-page-card" style={{ '--card-image': `url("${service.image}")` }}>
                 <div className="card-copy">
                   <h2>{service.title}</h2>
                   <p>{service.copy}</p>

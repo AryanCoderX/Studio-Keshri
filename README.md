@@ -2,7 +2,7 @@
 
 **Thoughtful photography, a personal approach, and a little Bhagalpur warmth in every frame.**
 
-Studio Keshri is a photography studio based in Bhagalpur, Bihar. This repository contains the studio website: a visual portfolio, service information, studio story, and direct ways to enquire or book a session.
+Established in 1965, Studio Keshri is a photography studio based in Bhagalpur, Bihar. This repository contains the studio website: a visual portfolio, service information, studio story, and direct ways to enquire or book a session.
 
 ## The website
 

@@ -112,8 +112,8 @@ export default function Home() {
                 <p className="eyebrow">Founder &amp; lead photographer</p>
                 <h2>Raghunandan Prasad Keshri</h2>
                 <span className="gold-rule" />
-                <p className="founder-copy">With over a decade behind the lens, Raghunandan Prasad Keshri blends documentary intimacy with editorial elegance. Every frame from Studio Keshri is crafted with patience, light and a deep love for storytelling.</p>
-                <div className="studio-stats"><div><strong>10+</strong><span>Years</span></div><div><strong>500+</strong><span>Weddings</span></div><div><strong>∞</strong><span>Memories</span></div></div>
+                <p className="founder-copy">Since 1965, Studio Keshri has been part of Bhagalpur’s stories. Raghunandan Prasad Keshri continues that tradition, blending documentary intimacy with editorial elegance in every frame.</p>
+                <div className="studio-stats"><div><strong>1965</strong><span>Established</span></div><div><strong>500+</strong><span>Weddings</span></div><div><strong>∞</strong><span>Memories</span></div></div>
               </article>
             </Reveal>
           </div>
