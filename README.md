@@ -1,16 +1,52 @@
-# React + Vite
+# Studio Keshri
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Thoughtful photography, a personal approach, and a little Bhagalpur warmth in every frame.**
 
-Currently, two official plugins are available:
+Studio Keshri is a photography studio based in Bhagalpur, Bihar. This repository contains the studio website: a visual portfolio, service information, studio story, and direct ways to enquire or book a session.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## The website
 
-## React Compiler
+- **Home** — studio introduction, featured work, gallery collections, client stories, location, and booking details.
+- **Gallery collections** — Family, Couples, Portrait, and additional portfolio collections.
+- **Services** — wedding, pre-wedding, and post-wedding photography.
+- **The studio** — meet founder and lead photographer Raghunandan Prasad Keshri.
+- **Contact** — call, email, find the studio, or start a WhatsApp conversation.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Get in touch
 
-## Expanding the ESLint configuration
+- **Phone / WhatsApp:** [+91 99348 24640](https://wa.me/919934824640)
+- **Email:** [hello@studiokeshri.in](mailto:hello@studiokeshri.in)
+- **Location:** Bhagalpur, Bihar, India
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Run locally
+
+Requirements: Node.js and npm.
+
+```bash
+npm install
+npm run dev
+```
+
+Vite will print the local address in the terminal. To create and preview a production build:
+
+```bash
+npm run build
+npm run preview
+```
+
+## Built with
+
+React, Vite, React Router, and CSS. The site uses a responsive layout, photography galleries, and lightweight interaction and reveal effects.
+
+## Project structure
+
+```text
+src/
+├── components/   # Shared navigation, footer, gallery, and interaction components
+├── data/         # Studio location and gallery data
+├── pages/        # Home, gallery, services, studio, and contact pages
+├── styles/       # Global styles and page-specific styles
+└── assets/       # Photography and other local assets
+```
+
+Gallery images are organized under `src/assets/Photos/` by collection. The gallery reads from those folders so the portfolio can be updated alongside its image files.
